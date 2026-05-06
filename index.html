@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>LISTADO GENERAL DE EJERCICIOS JAVASCRIP</title>
+<link rel="stylesheet" href="stilos.css">
+</head>
+<body>
+<h1>LISTADO GENERAL DE EJERCICIOS JAVASCRIP</h1>
+<div class="grid">
+<!-- ejercicios 1 -->
+<div class="card">
+<h3>1 Declarar una variable nombre y mostrarla en consola</h3>
+<input type="text" id="nombre" placeholder="Ej: Juan Pérez">
+<button onclick="ejercicio1()">Ejecutar</button>
+<button onclick="limpiar('nombre','res1')">Borrar</button>
+<div id="res1"></div>
+</div>
+<!--ejercicios 2 -->
+<div class="card">
+<h3>2 Declarar dos variables a y b y mostrar su suma.</h3>
+<input id="a" type="number" placeholder="Ingrese número A">
+<input id="b" type="number" placeholder="Ingrese número B">
+<button onclick="ejercicio2()">Ejecutar</button>
+<button onclick="limpiar('nombre','res1')">Borrar</button>
+<div id="res2"></div>
+</div>
+<!-- ejercicios 3 -->
+<div class="card">
+<h3>3 Declarar una variable edad e imprimir un mensaje con ella.</h3>
+<input id="edad" type="number" placeholder="Ingrese su edad">
+<button onclick="ejercicio3()">Ejecutar</button>
+<button onclick="limpiar('nombre','res1')">Borrar</button>
+<div id="res3"></div>
+</div>
+<!-- ejercicios 4 -->
+<div class="card">
+<h3>4 Convertir un número a cadena usando .toString().</h3>
+<input id="num4">
+<button onclick="ejercicio4()">Ejecutar</button>
+<button onclick="limpiar('nombre','res1')">Borrar</button>
+<div id="res4"></div>
+</div>
+<!-- ejercicios 5 -->
+<div class="card">
+<h3>5 Declarar una constante PI y mostrar su valor.</h3>
+<button onclick="ejercicio5()">Ejecutar</button>
+<button onclick="limpiar('nombre','res1')">Borrar</button>
+<div id="res5"></div>
+</div>
+<!-- ejercicios 6 -->
+<div class="card">
+<h3>6 Calcular el área de un rectángulo (base × altura).</h3>
+<input id="base" type="number" placeholder="Base">
+<input id="altura" type="number" placeholder="Altura">
+<button onclick="ejercicio6()">Ejecutar</button>
+<button onclick="limpiar('nombre','res1')">Borrar</button>
+<div id="res6"></div>
+</div>
+<!-- ejercicios 7 -->
+<div class="card">
+<h3>7 Calcular el residuo de una división usando %.</h3>
+<input id="n1" type="number" placeholder="Dividendo">
+<input id="n2" type="number" placeholder="Divisor">
+<button onclick="ejercicio7()">Ejecutar</button>
+<button onclick="limpiar('nombre','res1')">Borrar</button>
+<div id="res7"></div>
+</div>
+<!-- ejercicios 8 -->
+<div class="card">
+<h3>8 Incrementar una variable con ++.</h3>
+<input id="inc" type="number" placeholder="Número inicial">
+<button onclick="ejercicio8()">Ejecutar</button>
+<button onclick="limpiar('nombre','res1')">Borrar</button>
+<div id="res8"></div>
+</div>
+<!-- ejercicios 9 -->
+<div class="card">
+<h3>9 Comparar dos números usando operadores (>, <, ==).</h3>
+<input type="number" placeholder="Número A">
+<input type="number" placeholder="Número B">
+<button onclick="ejercicio9()">Ejecutar</button>
+<button onclick="limpiar('nombre','res1')">Borrar</button>
+<div id="res9"></div>
+</div>
+<!-- ejercicios 10 -->
+<div class="card">
+<h3>10 Evaluar si un número es mayor que 10.</h3>
+<input type="number" placeholder="Ingrese un número">
+<button onclick="ejercicio10()">Ejecutar</button>
+<button onclick="limpiar('nombre','res1')">Borrar</button>
+<div id="res10"></div>
+</div>
+<!-- ejercicios 11 -->
+<div class="card">
+<h3>11 Determinar si un número es par o impar.</h3>
+<input type="number" placeholder="Ingrese un número">
+<button onclick="ejercicio11()">Ejecutar</button>
+<button onclick="limpiar('nombre','res1')">Borrar</button>
+<div id="res11"></div>
+</div>
+<!-- ejercicios 12 -->
+<div class="card">
+<h3>12 Verificar si una persona es mayor de edad (≥ 18).</h3>
+<input type="number" placeholder="Ingrese edad">
+<button onclick="ejercicio12()">Ejecutar</button>
+<button onclick="limpiar('nombre','res1')">Borrar</button>
+<div id="res12"></div>
+</div>
+<!-- ejercicios 13 -->
+<div class="card">
+<h3>13 Comparar dos números usando if...else.</h3>
+<input type="number" placeholder="Número 1">
+<input type="number" placeholder="Número 2">
+<button onclick="ejercicio13()">Ejecutar</button>
+<button onclick="limpiar('nombre','res1')">Borrar</button>
+<div id="res13"></div>
+</div>
+<!-- ejercicios 14 -->
+<div class="card">
+<h3>14 Clasificar una nota (0–20) como aprobado o desaprobado.</h3>
+<input type="number" placeholder="Ingrese nota (0 - 20)">
+<button onclick="ejercicio14()">Ejecutar</button>
+<button onclick="limpiar('nombre','res1')">Borrar</button>
+<div id="res14"></div>
+</div>
+<!-- ejercicios 15 -->
+<div class="card">
+<h3>15 Usar switch para mostrar el día de la semana ( un numero del una al 7).</h3>
+<input type="number" placeholder="Ingrese número (1-7)">
+<button onclick="ejercicio15()">Ejecutar</button>
+<button onclick="limpiar('nombre','res1')">Borrar</button>
+<div id="res15"></div>
+</div>
+<!-- ejercicios 16 -->
+<div class="card">
+<h3>16 Imprimir números del 1 al 10 con for.</h3>
+<button onclick="ejercicio16()">Ejecutar</button>
+<button onclick="limpiar('nombre','res1')">Borrar</button>
+<div id="res16"></div>
+</div>
+<!-- ejercicios 17 -->
+<div class="card">
+<h3>17 Sumar los números del 1 al 100.</h3>
+<button onclick="ejercicio17()">Ejecutar</button>
+<button onclick="limpiar('nombre','res1')">Borrar</button>
+<div id="res17"></div>
+</div>
+<!-- ejercicios 18 -->
+<div class="card">
+<h3>18 Mostrar la tabla de multiplicar de un número.</h3>
+<input type="number" placeholder="Ingrese un número">
+<button onclick="ejercicio18()">Ejecutar</button>
+<button onclick="limpiar('nombre','res1')">Borrar</button>
+<div id="res18"></div>
+</div>
+<!-- ejercicios 19 -->
+<div class="card">
+<h3>19 Contar del 10 al 1 usando while.</h3>
+<button onclick="ejercicio19()">Ejecutar</button>
+<button onclick="limpiar('nombre','res1')">Borrar</button>
+<div id="res19"></div>
+</div>
+<!-- ejercicios 20 -->
+<div class="card">
+<h3>20 Recorrer un arreglo e imprimir sus elementos.</h3>
+<button onclick="ejercicio20()">Ejecutar</button>
+<button onclick="limpiar('nombre','res1')">Borrar</button>
+<div id="res20"></div>
+</div>
+</div>
+<script src="ejercicios.js"></script>
+</body>
+</html>
